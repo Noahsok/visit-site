@@ -98,7 +98,7 @@
   grid-template-columns: 1fr 1.7fr;
   gap: calc(var(--gap) * 1.4);
   align-items: center;
-  padding: clamp(56px, 7vw, 110px) var(--gap) 0;
+  padding: clamp(56px, 7vw, 110px) var(--gap);
 }
 .listen p {
   margin-top: 20px;
