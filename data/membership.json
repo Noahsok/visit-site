@@ -1,0 +1,32 @@
+{
+  "intro": "To join, come to Visit and talk to the staff.",
+  "photo": "snack",
+  "tiers": [
+    {
+      "name": "One Night",
+      "price": "$5",
+      "perks": [
+        "The members' bar, for one night"
+      ]
+    },
+    {
+      "name": "Classic",
+      "price": "$20 a year",
+      "perks": [
+        "The members' bar",
+        "Members events",
+        "Members newsletter"
+      ]
+    },
+    {
+      "name": "Enthusiast",
+      "price": "$60 a year",
+      "perks": [
+        "Everything in Classic",
+        "Three guests, any time",
+        "The Enthusiast's cocktail menu",
+        "Collector's Credit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+/* Music page. The numbers in .vibes place each photo on a 12-column grid, in the order listed in data/music.json. */
+.music-open {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+}
+.music-open img {
+  width: 100%;
+}
+.music-open div {
+  padding: 32px var(--gap);
+  max-width: 36em;
+  display: grid;
+  gap: 18px;
+}
+.nights {
+  padding: 0 var(--gap) clamp(56px, 7vw, 110px);
+}
+.nights h2 {
+  margin-bottom: 24px;
+}
+.music-open + .nights {
+  padding-top: clamp(56px, 7vw, 110px);
+}
+.nights li {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: var(--gap);
+  align-items: baseline;
+  border-top: 1px solid #fff3;
+  padding: 18px 0;
+}
+.lastminute {
+  border-top: 1px solid #fff3;
+  padding-top: 18px;
+}
+.vibes {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--gap);
+  align-items: end;
+  padding: 0 var(--gap) clamp(56px, 8vw, 120px);
+}
+.vibes img {
+  width: 100%;
+}
+.vibes > :nth-child(1) {
+  grid-column: 1 / 7;
+}
+.vibes > :nth-child(2) {
+  grid-column: 8 / 13;
+}
+.vibes > :nth-child(3) {
+  grid-column: 1 / 5;
+}
+.vibes > :nth-child(4) {
+  grid-column: 5 / 9;
+}
+.vibes > :nth-child(5) {
+  grid-column: 9 / 13;
+}
+.vibes > :nth-child(6) {
+  grid-column: 7 / 10;
+}
+.vibes > :nth-child(7) {
+  grid-column: 10 / 13;
+}
+.nights h3 {
+  font-size: clamp(26px, 2.6vw, 38px);
+}
+
+@media (max-width: 800px) {
+  .music-open {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vibes > :nth-child(n) {
+    grid-column: 1 / 13;
+  }
+  .vibes > :nth-child(4) {
+    grid-column: 1 / 7;
+  }
+  .vibes > :nth-child(5) {
+    grid-column: 7 / 13;
+  }
+  .vibes > :nth-child(6) {
+    grid-column: 1 / 7;
+  }
+  .vibes > :nth-child(7) {
+    grid-column: 7 / 13;
+  }
+  .nights li {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}

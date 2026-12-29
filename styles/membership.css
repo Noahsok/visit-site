@@ -1,0 +1,62 @@
+/* Membership page */
+.membership {
+  display: grid;
+  grid-template-columns: 1.9fr minmax(0, 1fr);
+  gap: calc(var(--gap) * 1.4);
+  padding: clamp(16px, 3vw, 44px) var(--gap) 100px;
+}
+.membership .lede {
+  margin: 16px 0 48px;
+}
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: calc(var(--gap) * 0.7);
+}
+.card {
+  aspect-ratio: 7 / 4;
+  background: #fff;
+  box-shadow:
+    0 1px 2px #0003,
+    0 10px 24px #0002;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 14px 16px;
+}
+.card img {
+  width: 74px;
+}
+.tiers section:first-child .card {
+  background: var(--pine);
+  color: #000;
+}
+.tiers section:last-child .card {
+  background: #111;
+  color: #fff;
+}
+.tiers section:last-child .card img {
+  filter: invert(1);
+}
+.tiers h2 {
+  font-size: 28px;
+  margin: 24px 0 10px;
+}
+.tiers li {
+  padding: 5px 0;
+}
+.membership > figure img {
+  width: 100%;
+}
+
+@media (max-width: 800px) {
+  .membership {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .tiers {
+    grid-template-columns: 1fr;
+  }
+}

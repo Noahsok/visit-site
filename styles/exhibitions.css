@@ -1,0 +1,88 @@
+/* Exhibitions */
+.index {
+  padding: clamp(20px, 4vw, 60px) var(--gap) 110px;
+}
+.index .lede {
+  max-width: 24em;
+  margin: 18px 0 clamp(40px, 5vw, 76px);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(44px, 5vw, 80px) var(--gap);
+  align-items: end;
+}
+.grid img {
+  width: 100%;
+}
+.grid h2 {
+  font-size: 30px;
+  padding: 14px 0 6px;
+}
+.grid h2 {
+  min-height: 3.7em;
+}
+.title {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px var(--gap);
+  padding: clamp(16px, 3vw, 44px) var(--gap) clamp(24px, 3vw, 44px);
+}
+.show .lead {
+  padding: 0 var(--gap);
+}
+.show .lead img {
+  width: auto;
+  max-height: 86svh;
+}
+.show .lead.wide img {
+  max-width: 100%;
+}
+.text {
+  max-width: 40em;
+  margin: 0 auto;
+  padding: clamp(48px, 7vw, 100px) var(--gap);
+  font-size: 17px;
+}
+.text p + p {
+  margin-top: 1.1em;
+}
+.text > p:first-child {
+  font: clamp(24px, 2vw, 30px)/1.24 var(--serif);
+}
+.text h2 {
+  font-size: 30px;
+  margin: 44px 0 14px;
+}
+.photos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--gap);
+  padding: 0 var(--gap);
+  align-items: end;
+}
+.photos img {
+  width: 100%;
+}
+.credit {
+  padding: 20px var(--gap) 0;
+  font-size: 14px;
+}
+.next {
+  padding: clamp(56px, 7vw, 100px) var(--gap);
+  font: 30px/1.2 var(--serif);
+}
+
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .grid h2 {
+    min-height: 0;
+  }
+  .photos {
+    grid-template-columns: 1fr;
+  }
+}

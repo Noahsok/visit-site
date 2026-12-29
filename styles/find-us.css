@@ -1,0 +1,26 @@
+/* Find us page */
+.find {
+  display: grid;
+  justify-content: start;
+  grid-template-columns: auto minmax(0, 34em);
+  gap: calc(var(--gap) * 1.6);
+  padding: 12px var(--gap) 90px;
+  align-items: end;
+}
+.find > figure img {
+  height: min(82svh, 900px);
+  width: auto;
+}
+.find div {
+  display: grid;
+  gap: 24px;
+}
+@media (max-width: 800px) {
+  .find {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .find > figure img {
+    height: auto;
+    width: 100%;
+  }
+}
