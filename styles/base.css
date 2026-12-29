@@ -1,0 +1,86 @@
+/* The site follows the room: white wall, pine rail, dark wainscot below it, wood-panelled bar next door. */
+:root {
+  --serif: 'Instrument Serif', Georgia, serif;
+  --sans: 'DM Sans Variable', 'DM Sans', Helvetica, sans-serif;
+  --gap: clamp(20px, 3.4vw, 52px);
+  --wall: #fff;
+  --ink: #161616;
+  --pine: #ab743b;
+  --dado: #1c1d1f;
+  --panel: #1f0e04;
+  --warm: #f3e6d6;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+  margin: 0;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  background: var(--wall);
+  color: var(--ink);
+  font: 16px/1.55 var(--sans);
+  overflow-x: clip;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+h1,
+h2,
+h3 {
+  font: 400 clamp(38px, 4.3vw, 64px)/1 var(--serif);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h1 a,
+h2 a {
+  text-decoration: none;
+}
+em {
+  display: block;
+}
+b {
+  font-weight: 600;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+.lede {
+  font: clamp(23px, 2vw, 30px)/1.24 var(--serif);
+  text-wrap: pretty;
+}
+figcaption {
+  font-size: 14px;
+  line-height: 1.4;
+  padding-top: 10px;
+}
+
+/* The bar and music pages are dark */
+body:has(.dark) {
+  background: var(--panel);
+  color: var(--warm);
+}
+body:has(.dark) header img {
+  filter: invert(1);
+}
+body:has(.music) {
+  background: #0d0606;
+  color: #f5ebe6;
+}

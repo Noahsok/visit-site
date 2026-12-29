@@ -1,0 +1,236 @@
+{
+  "americano": {
+    "alt": "A red drink with orange peel in low light",
+    "caption": "Americano"
+  },
+  "archive": {
+    "alt": "A pink light sculpture against the gallery's peeling green wall",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/1da6f8f0-b0bb-4bbf-9e68-852232b808ba/archive+poster.png",
+    "crop": [
+      0.061,
+      0.206,
+      0.937,
+      0.827
+    ]
+  },
+  "bailey": {
+    "alt": "Ruby Bailey infinity painting: white steel with cut-away ornament and small magnetic prints",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/9a10b1e6-65f5-4ad7-8408-876d81311344/fragments-+ruby+baileyV2V2.jpg",
+    "crop": [
+      0.197,
+      0.225,
+      0.805,
+      0.804
+    ]
+  },
+  "bar-caviar": {
+    "alt": "A martini with a dish of caviar and cheese on a stone table"
+  },
+  "bar-cosmo": {
+    "alt": "A tattooed hand holding a cosmopolitan against wood panelling"
+  },
+  "bar-gallery": {
+    "alt": "Two cocktails on a stone table between armchairs, under two works on the gallery wall",
+    "caption": "During An Inconsistent Triad"
+  },
+  "bar-ice": {
+    "alt": "Hands cracking ice in a bar towel"
+  },
+  "bar-lightbox": {
+    "alt": "A guest holding a martini in front of a glowing lightbox work",
+    "caption": "During An Inconsistent Triad"
+  },
+  "bar-offerings": {
+    "alt": "A cocktail, olives, cheese, a candle and a menu on a round stone table in the dark"
+  },
+  "bar-pour": {
+    "alt": "A gimlet strained into a coupe"
+  },
+  "bar-stir": {
+    "alt": "A bartender stirring a drink over ice"
+  },
+  "gate": {
+    "alt": "The iron gate on Chambers Street with a small Visit sign, behind pink blossom"
+  },
+  "hand": {
+    "alt": "A bartender setting down a dish among cocktails and flowers"
+  },
+  "hide-apple": {
+    "alt": "A skunk on a shop table facing a computer that shows another skunk",
+    "caption": "(40.7410684, -74.0054267), 2026. 16 × 20 in."
+  },
+  "hide-beach": {
+    "alt": "A skunk nosing the sand at the edge of the ocean",
+    "caption": "(40.5743101, -73.9588773), 2026. 16 × 20 in."
+  },
+  "hide-curtain": {
+    "alt": "A skunk slipping through a torn plastic strip curtain",
+    "caption": "(40.7276401, -73.9924911), 2026. 20 × 24 in."
+  },
+  "hide-lunch": {
+    "alt": "Two skunks sharing a fast food meal on a tiled floor",
+    "caption": "(40.7352410, -73.9942768), 2026. 20 × 24 in."
+  },
+  "hide-wigs": {
+    "alt": "A skunk's raised tail in front of wigs on mannequin heads",
+    "caption": "(40.7333940, -73.9909720), 2026. 16 × 20 in."
+  },
+  "martinis": {
+    "alt": "Two martinis carried on a silver tray"
+  },
+  "mezcal": {
+    "alt": "A tall sparkling drink on the plywood bar",
+    "caption": "Mezcal & Honey"
+  },
+  "moran-stall": {
+    "alt": "Lucas Moran painting of a flea market stall, hung above the gallery's pine rail",
+    "caption": "Lucas Moran, installed at Visit"
+  },
+  "moran-tent": {
+    "alt": "Lucas Moran painting of an antiques tent at a Paris flea market",
+    "caption": "Tent with Antiques, 2026. Oil on canvas, 18 × 24 in."
+  },
+  "music-coupe": {
+    "alt": "A dark cocktail in a coupe against amber light"
+  },
+  "music-crowd": {
+    "alt": "A musician playing in the gallery, seen past the heads of the crowd, with a red light leak across the film",
+    "caption": "Photo: Fritz Cook"
+  },
+  "music-dj": {
+    "alt": "A DJ bent over the decks in red light"
+  },
+  "music-doorway": {
+    "alt": "People talking in the bar, seen through a lit doorway from the dark gallery"
+  },
+  "music-hand": {
+    "alt": "A hand reaching from behind a curtain with a martini glass"
+  },
+  "music-heels": {
+    "alt": "Black heels resting on a stone table beside a pink martini and a candle"
+  },
+  "music-shoes": {
+    "alt": "Sneakers on the rung of a bar stool over a patterned rug"
+  },
+  "music-talk": {
+    "alt": "Three people talking in the wood-panelled bar, a white light flaring behind them",
+    "caption": "Photo: Fritz Cook"
+  },
+  "nares": {
+    "alt": "Zarina Nares: inverted black and white image of a car in floodwater",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/44c66a08-61e3-4207-b527-27267002529e/real+feelings+website+posterV3V2.png",
+    "crop": [
+      0.059,
+      0.286,
+      0.937,
+      0.705
+    ]
+  },
+  "oakes-17": {
+    "alt": "A pink light sculpture with four branching arms",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/5b8ad43b-e86d-48a5-8966-e9c4ddd0f9a7/McKinley_Visit_Brian_Oakes-17.jpg"
+  },
+  "oakes-19": {
+    "alt": "Light sculptures suspended across the white-walled gallery",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/572489dc-b927-413c-80ee-a03b0088a998/McKinley_Visit_Brian_Oakes-19.jpg"
+  },
+  "oakes-20": {
+    "alt": "A white light sculpture in front of a red diamond wall piece",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/ad3d8d4e-1d07-4d04-8640-685aa247ce8e/McKinley_Visit_Brian_Oakes-20.jpg"
+  },
+  "oakes-22": {
+    "alt": "Detail of red and amber circuit-board forms",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/0ed6688a-c80b-425a-ae16-b131628a11a8/McKinley_Visit_Brian_Oakes-22.jpg"
+  },
+  "oakes-23": {
+    "alt": "A tiered red chandelier glowing over patterned rugs",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/e67c96db-2fb6-4889-9b96-106f92badecf/McKinley_Visit_Brian_Oakes-23.jpg"
+  },
+  "oakes-24": {
+    "alt": "Silver, white and pink light sculptures at different heights",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/82f91b32-f11f-4d18-951d-2f020ebf0187/McKinley_Visit_Brian_Oakes-24.jpg"
+  },
+  "oakes-25": {
+    "alt": "A pink four-armed light sculpture above the DJ booth",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/db409038-1895-48d2-a1e2-402cb87c48ae/McKinley_Visit_Brian_Oakes-25.jpg"
+  },
+  "oakes-27": {
+    "alt": "Two red wall pieces between hanging white sculptures",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/7ca9eb76-ff50-48a9-a33e-5b9a443c7a02/McKinley_Visit_Brian_Oakes-27.jpg"
+  },
+  "oakes-28": {
+    "alt": "White and red light sculptures against the gallery's peeling plaster wall",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/68636aa7-9603-4e5e-b5b0-603e18a7fb1f/McKinley_Visit_Brian_Oakes-28.jpg"
+  },
+  "oakes-29": {
+    "alt": "A winged white light sculpture beside a red wall piece",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/a0fb9a3b-8283-4d49-add1-da969c09c2cd/McKinley_Visit_Brian_Oakes-29.jpg"
+  },
+  "oakes-30": {
+    "alt": "A visitor looking up at a white light sculpture",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/e374d016-4359-4dbc-b104-5988047cbca4/McKinley_Visit_Brian_Oakes-30.jpg"
+  },
+  "oakes-32": {
+    "alt": "A visitor lit red by a chandelier sculpture",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/8115b822-e63c-4c34-b0fc-9ec68e4619d7/McKinley_Visit_Brian_Oakes-32.jpg"
+  },
+  "oakes-33": {
+    "alt": "Four LED sculptures hanging in the gallery under a dark steel ceiling",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/97855a6f-238e-471a-948b-488492655954/McKinley_Visit_Brian_Oakes-33.jpg"
+  },
+  "oakes-6": {
+    "alt": "A large silver light sculpture above red wall pieces",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/d961be42-61f5-4d6c-b3b1-83c4e4cc5c77/McKinley_Visit_Brian_Oakes-6.jpg"
+  },
+  "shibata": {
+    "alt": "Yuichiro Shibata monoprint: red angular planes split by a blue line on cream",
+    "source": "https://images.squarespace-cdn.com/content/v1/6829d728afdbf212df55144a/b014e8ad-141d-4052-b09b-8694447fe408/Yuichiro+shibata+flier+1.png",
+    "crop": [
+      0.0745,
+      0.151,
+      0.9155,
+      0.769
+    ],
+    "caption": "Yuichiro Shibata, monoprint"
+  },
+  "snack": {
+    "alt": "Two black armchairs, a stone table with snacks and a candle, and two framed drawings",
+    "caption": "Drawings by Jack Henry"
+  },
+  "table": {
+    "alt": "Caviar, cheese, a candle and half-finished drinks on the bar"
+  },
+  "triad-artists": {
+    "alt": "Three people standing together in front of a lightbox at the opening"
+  },
+  "triad-group": {
+    "alt": "Five people gathered behind a resin sculpture on a plinth"
+  },
+  "triad-opening": {
+    "alt": "Black and white photograph of guests talking and drinking at an opening"
+  },
+  "triad-visitors": {
+    "alt": "Two visitors looking at a lightbox, with a cast resin work on the floor"
+  },
+  "zinghini-1": {
+    "alt": "Three model houses on tripods before three projected night scenes"
+  },
+  "zinghini-13": {
+    "alt": "Model houses glowing in the dark gallery"
+  },
+  "zinghini-16": {
+    "alt": "Light streaming from the window of a model house"
+  },
+  "zinghini-20": {
+    "alt": "Projector light filling the gallery"
+  },
+  "zinghini-21": {
+    "alt": "A beam of blue light crossing the gallery above small lit wooden houses"
+  },
+  "zinghini-3": {
+    "alt": "A lit wooden model house beneath a projection of a modern home"
+  },
+  "zinghini-5": {
+    "alt": "A small lit house mounted on the wall above the pine rail"
+  }
+}

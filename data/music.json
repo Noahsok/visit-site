@@ -1,0 +1,45 @@
+{
+  "title": "Music",
+  "lede": "Not everyone feels at home in a gallery. Most people know what to do with a drink and some music.",
+  "text": [
+    "So the art comes first, and the rest is there to make it easier to walk in. A playlist is on whenever the gallery is open. Some nights there is a band, a DJ or a listening party.",
+    "Look at the work, or just listen for a while. Either is a good way to spend an evening here."
+  ],
+  "lastminute": "Some sets come together at the last minute. Those go up on Instagram first,",
+  "mainPhoto": "music-dj",
+  "photos": [
+    "music-heels",
+    "music-doorway",
+    "music-hand",
+    "music-shoes",
+    "music-coupe",
+    "music-crowd",
+    "music-talk"
+  ],
+  "nights": [
+    {
+      "date": "2027-01-06",
+      "name": "Jazz"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Jeff Koch Trio",
+      "show": "lexi-hide-inside-joke"
+    },
+    {
+      "date": "2026-11-28",
+      "name": "Listening party with Zohar and Adam",
+      "show": "lexi-hide-inside-joke"
+    },
+    {
+      "date": "2026-11-04",
+      "name": "Jazz trio",
+      "show": "lucas-moran-nothing-new"
+    },
+    {
+      "date": "2026-09-18",
+      "name": "Austin and Zoobiana",
+      "show": "yuichiro-shibata-monoprints"
+    }
+  ]
+}

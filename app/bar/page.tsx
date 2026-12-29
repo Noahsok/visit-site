@@ -1,50 +1,28 @@
-import { client, urlFor } from '@/lib/sanity';
-import Image from 'next/image';
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import Gallery from '@/components/Gallery';
+import Photo from '@/components/Photo';
+import { bar } from '@/lib/content';
 
-async function getData() {
-  const query = `*[_type == "barPage"][0] {
-    headline,
-    description,
-    photos
-  }`;
-  
-  return client.fetch(query);
-}
+export const metadata: Metadata = { title: 'Bar', description: bar.text[0] };
 
-export default async function Bar() {
-  const data = await getData();
-
+export default function Bar() {
   return (
-    <main>
-      <h1 className="page-title">Bar</h1>
-      
-      <div className="intro">
-        {data?.description ? (
-          <p>{data.description}</p>
-        ) : (
-          <>
-            <p>A cocktail bar for members and their guests.</p>
-            <p>Thursday – Saturday, 6pm – 12am</p>
-          </>
-        )}
+    <main className="bar dark">
+      <div className="martinis">
+        <Photo name={bar.mainPhoto} sizes="(max-width: 800px) 100vw, 55vw" priority />
       </div>
-
-      {data?.photos && data.photos.length > 0 && (
-        <div className="photo-grid">
-          {data.photos.map((photo: any, index: number) => (
-            <div key={index} className="photo">
-              <Image
-                src={urlFor(photo).width(800).url()}
-                alt="Visit bar"
-                fill
-                style={{ objectFit: 'cover' }}
-              />
-            </div>
-          ))}
-        </div>
-      )}
+      <div className="intro">
+        <h1>The bar</h1>
+        {bar.text.map((t) => (
+          <p key={t}>{t}</p>
+        ))}
+        <p>{bar.guests}</p>
+        <p>
+          <Link href="/membership">Become a member</Link>
+        </p>
+      </div>
+      <Gallery className="plates" photos={bar.photos} />
     </main>
   );
 }
-
-export const revalidate = 60;

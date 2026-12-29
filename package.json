@@ -1,25 +1,26 @@
 {
   "name": "visit-site",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/resize-photos.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/resize-photos.mjs",
     "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "postbuild": "node scripts/old-links.mjs",
+    "photos": "node scripts/get-photos.mjs"
   },
   "dependencies": {
-    "@sanity/client": "^6.15.0",
-    "@sanity/image-url": "^1.0.2",
-    "next": "14.1.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@types/node": "^20.11.0",
-    "@types/react": "^18.2.0",
-    "typescript": "^5.3.0",
-    "sanity": "^3.30.0",
-    "@sanity/vision": "^3.30.0"
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "5.9"
   }
 }
